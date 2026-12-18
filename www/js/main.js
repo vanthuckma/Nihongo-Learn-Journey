@@ -2,11 +2,11 @@
 /* Bộ định tuyến (#/trang/tham-số), khung giao diện và khởi động app. */
 const App = (() => {
   const VERSION = '1.0.0'; // số phiên bản hiển thị (chỉ đổi khi phát hành chính thức)
-  const BUILD = 1; // update.bat tự tăng mỗi lần cập nhật — dùng để báo có bản mới
+  const BUILD = 2; // update.bat tự tăng mỗi lần cập nhật — dùng để báo có bản mới
   const { icon, esc, $ } = UI;
   const NAV = [
     {id:'home',label:'Hôm nay',ic:'home'},
-    {id:'journey',label:'Lộ trình',ic:'target',sub:['day','jreading','jlisten','jquiz','jgrammar']},
+    {id:'journey',label:'Lộ trình',ic:'target',sub:['day','jreading','jlisten','jquiz','jgrammar','jmilestone']},
     {id:'learn',label:'Học tập',ic:'book',sub:['cards','study','jstudy','words','kanji','grammar','connectors','relations','kaiwa','phrases','shadow','pron','exam','music','quiz','data','update','n1']},
     {id:'review',label:'Ôn tập',ic:'refresh',sub:['weekly','progress']},
     {id:'settings',label:'Cài đặt',ic:'gear',sub:['jsettings']}
@@ -134,6 +134,7 @@ const App = (() => {
     if (!Store.s.onboarded && Views.welcome && !location.hash.replace(/^#\/?/, '')) location.replace('#/welcome');
     render();
     JourneyReminder.start();
+    JourneyAssess.start();
     whatsNew();
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
       navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(r => {

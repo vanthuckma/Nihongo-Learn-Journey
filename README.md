@@ -4,7 +4,7 @@
 **Học chắc mà yêu tiếng Nhật.** Phiên bản độc lập dành cho lộ trình 180 ngày đến N2, có kho N1 thực tế tự chọn.
 
 <!-- stats:start -->
-> **Bản dựng 1** (1.0.0) · 11.261 thẻ (gồm 2.215 kanji) · 431 mẫu ngữ pháp · 70 bài hội thoại (70 có ảnh riêng) · 222 mẫu câu · 50 bài hát
+> **Bản dựng 2** (1.0.0) · 11.261 thẻ (gồm 2.215 kanji) · 431 mẫu ngữ pháp · 70 bài hội thoại (70 có ảnh riêng) · 222 mẫu câu · 50 bài hát
 <!-- stats:end -->
 
 ## Chạy trên Windows (không cần npm install)
@@ -59,6 +59,7 @@ Chọn signing team và Bundle Identifier `com.nihongopro.journey` (đổi nếu
 - `www/data/journey-relations.js`: cặp từ và cách dùng đối chiếu.
 - `www/data/journey-practice.js`: bài đọc/nghe mini và câu hỏi tự biên soạn.
 - `www/js/journey-model.js`: tiến độ, queue, SRS, nhật ký ôn, nhắc nhở.
+- `www/js/journey-assess.js`: đánh giá giai đoạn (ngày 30/60/90/120/150/180), phân tích kỹ năng, huy hiệu, thời gian học, học bù.
 - `www/js/views-journey.js` / `www/css/journey.css`: giao diện Journey.
 - `www/js/store.js`: duy nhất hệ SRS, sao lưu và khôi phục.
 - `www/data/*`, `www/js/views-*.js`: học liệu và chức năng giữ lại từ Classic. `www/sw.js`: cache offline.

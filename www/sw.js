@@ -1,5 +1,5 @@
 /* Service worker: lưu toàn bộ app để dùng offline. VERSION (số bản dựng) do update.bat tự tăng mỗi lần cập nhật. */
-const VERSION = 'journey-b1';
+const VERSION = 'journey-b2';
 const FILES = [
   './',
   './audio/practice-original.mp3',
@@ -176,6 +176,7 @@ const FILES = [
   './images/office.png',
   './index.html',
   './js/data.js',
+  './js/journey-assess.js',
   './js/journey-model.js',
   './js/main.js',
   './js/speech.js',

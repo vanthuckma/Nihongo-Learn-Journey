@@ -18,6 +18,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict');
  await nav('jreading/1');await p.locator('[data-answer="0"]').click();await p.locator('#nextq').click();await p.locator('[data-answer="1"]').click();await p.locator('#nextq').click();assert.ok((await p.locator('main').innerText()).includes('100%'));
  await nav('jlisten/1');await p.locator('[data-answer="1"]').click();await p.locator('#nextq').click();await p.locator('[data-answer="1"]').click();await p.locator('#nextq').click();assert.ok((await p.locator('main').innerText()).includes('100%'));
  await nav('jsettings');await p.locator('[data-mascot="cat"]').click();await nav('home');assert.ok((await p.locator('.jhero img').getAttribute('src')).includes('cat.webp'));
+ await nav('jmilestone');assert.equal(await p.locator('.j-mitem').count(),6);assert.ok(await p.evaluate(()=>JourneyAssess.build(30).length)>=30);await nav('progress');assert.equal(await p.locator('.j-skill').count(),5);
  await nav('journey/6');assert.equal(await p.locator('.j-day').count(),30);
  await nav('learn');await nav('settings');await nav('exam');await nav('kaiwa');await nav('shadow');await nav('words/N2');await nav('grammar/N2');await nav('progress');await nav('data');await nav('update');
  await nav('home');await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForFunction(()=>!!navigator.serviceWorker.controller,{timeout:15000});

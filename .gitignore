@@ -1,0 +1,23 @@
+node_modules/
+.DS_Store
+Thumbs.db
+android/.gradle/
+ios/App/Pods/
+# Chỉ để trên máy, không đưa lên GitHub
+_backup_v5.2/
+資料/
+Nihongo-Learn-upload/
+Nihongo-Learn-main/
+Nihongo-Learn/
+*.zip
+local-only/
+*.mp3
+# Ngoại lệ: giai điệu luyện tập tự tạo (10 giây) có trong cache offline — bắt buộc phải có trên GitHub
+!www/audio/practice-original.mp3
+*.m4a
+*.wav
+# Tệp của bản cũ (5.x) không còn dùng
+www/app.js
+www/manage.js
+www/init.js
+www/style.css

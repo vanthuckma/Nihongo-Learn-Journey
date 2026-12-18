@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "build": 1,
+  "date": "2026-12-18",
+  "notes": [
+    "Phiên bản Journey độc lập: lộ trình 180 ngày, flashcard SRS, ôn tuần, từ nối và mascot"
+  ],
+  "schema": 7,
+  "content": {
+    "id": "03b31706",
+    "counts": {
+      "words": 11261,
+      "grammar": 431,
+      "dialogs": 70,
+      "phrases": 222,
+      "songs": 50
+    }
+  }
+}

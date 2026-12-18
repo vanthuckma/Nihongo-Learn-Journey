@@ -1,0 +1,6 @@
+# Build 18 — Music
+- Search by title/artist, filter personal media, import LRC (UTF-8), seek by lyric, A–B repeat, five speeds. Audio and lyrics remain in IndexedDB; normal progress backup does not include media. Keep original files separately. Browser storage can be evicted.
+- A–B: play or seek to start, press A, seek to end, press B. Clear A–B to resume normal playback. LRC format `[00:12.50]日本語` with optional offset. Timing is user supplied, not automatic transcription.
+- Original 10.4-second instrumental practice MP3 included; no commercial recordings downloaded. Download then import via Files. Existing YouTube search links need network. Verify rights for each old lyric and asset before commercial release; existing public-domain claims are not a legal clearance.
+- Test on iPhone: import MP3/M4A and LRC, restart offline, seek, A–B, change page, replace/delete audio, quota error, upgrade from B17. Browser and iOS tests not performed here. Playback speed and file codec support vary by device.
+- Deploy: copy into existing clone (preserve .git), npm run check, git diff --stat, git add -A, git commit -m "Build 18 Music", git push origin main. Do not run update.bat again for this pre-numbered build.

@@ -1,0 +1,20 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> app-nihongo-pro-journey@1.0.0 check
+> node -e "for(const f of require('fs').readdirSync('www/js'))require('child_process').execSync('node --check www/js/'+f)" && node --check www/sw.js && node tests/content.cjs && node tests/speech.cjs && node tests/music.cjs && node tests/journey.cjs && node tests/view-smoke.cjs
+
+{ kanji: [ 79, 166, 367, 367, 1236 ] }
+{ songs: 50, N5: 704, N4: 666, N3: 2028, N2: 1830 }
+{ words: 11261, grammar: 431, dialogs: 70, phrases: 222 }
+version.json: schema 7, nội dung 03b31706
+README: đã cập nhật số liệu
+{ build: 1, offlineFiles: 192, dialogsWithoutOwnImage: [] }
+store: OK
+restore rollback: OK
+speech cancellation: OK
+LRC parser: OK
+journey: 180 days + all IDs + new/known/SRS + weekly log + course gate + backup + independent storage OK
+course { word: 5228, kanji: 979, grammar: 295 } connectors 48 relations 32 readings 18 listenings 18 N1 2666
+view generation: 19 route states; front/back/grade handlers OK (mock host, not browser layout)
+
+Browser smoke: not executed (Chromium unavailable); device/native and offline installation require validation on iPhone.

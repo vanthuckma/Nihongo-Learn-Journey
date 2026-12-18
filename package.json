@@ -1,0 +1,21 @@
+{
+  "name": "app-nihongo-pro-journey",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "node -e \"for(const f of require('fs').readdirSync('www/js'))require('child_process').execSync('node --check www/js/'+f)\" && node --check www/sw.js && node tests/content.cjs && node tests/speech.cjs && node tests/music.cjs && node tests/journey.cjs && node tests/view-smoke.cjs",
+    "sync": "cap sync",
+    "ios": "cap open ios",
+    "android": "cap open android",
+    "start": "node tools/serve.cjs"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0",
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/local-notifications": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}

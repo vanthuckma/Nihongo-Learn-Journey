@@ -1,0 +1,41 @@
+{
+  "name": "Nihongo Pro Journey – 180 ngày chinh phục N2",
+  "short_name": "Nihongo Journey",
+  "description": "Học chắc – yêu tiếng Nhật. Lộ trình 180 ngày đến N2 và N1 ứng dụng.",
+  "lang": "vi",
+  "start_url": "./index.html#/home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFF8EE",
+  "theme_color": "#52796F",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Học hôm nay",
+      "url": "./index.html#/home"
+    },
+    {
+      "name": "Ôn tập",
+      "url": "./index.html#/review"
+    }
+  ],
+  "id": "./"
+}

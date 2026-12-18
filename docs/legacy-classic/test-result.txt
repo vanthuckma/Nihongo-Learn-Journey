@@ -1,0 +1,26 @@
+
+> nihongo-pro@1.0.0 check
+> node -e "for(const f of require('fs').readdirSync('www/js'))require('child_process').execSync('node --check www/js/'+f)" && node --check www/sw.js && node tests/content.cjs && node tests/speech.cjs && node tests/music.cjs
+
+{ kanji: [ 79, 166, 367, 367, 1236 ] }
+{ songs: 50, N5: 704, N4: 666, N3: 2028, N2: 1830 }
+{ words: 8618, grammar: 331, dialogs: 66, phrases: 222 }
+{
+  build: 18,
+  offlineFiles: 114,
+  dialogsWithoutOwnImage: [
+    'k8-design',
+    'k8-thread',
+    'k8-git',
+    'k8-api',
+    'k8-test',
+    'k8-release',
+    'k9-it-timeout',
+    'k9-it-handover',
+    'k9-daily-pharmacy',
+    'k9-daily-repair'
+  ]
+}
+store: OK
+speech cancellation: OK
+LRC parser: OK
